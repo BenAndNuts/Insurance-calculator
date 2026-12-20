@@ -1,0 +1,11 @@
+{
+  "name": "Simulateur Assurance Vie — Profil Risqué ETF",
+  "short_name": "Simu AV",
+  "description": "Projections Monte Carlo d'assurance vie pour un profil risqué 100 % ETF.",
+  "lang": "fr",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#eef4fb",
+  "theme_color": "#eef4fb",
+  "icons": []
+}
