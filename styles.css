@@ -619,6 +619,7 @@ input[type="range"]::-moz-range-thumb {
 
 .amount-input {
   flex: 1;
+  min-width: 0;
   display: flex;
   align-items: center;
   background: var(--input-bg);
@@ -635,18 +636,20 @@ input[type="range"]::-moz-range-thumb {
   font-family: 'Inter', sans-serif;
   font-size: 22px;
   font-weight: 500;
-  min-width: 0;
+  min-width: 5ch;
   color: var(--c-text);
 }
 
 .amount-input .euro {
   font-size: 18px;
   color: var(--c-text-mute);
+  flex-shrink: 0;
 }
 
 .step-btn {
   width: 48px;
   height: 48px;
+  flex-shrink: 0;
   border-radius: 50%;
   border: 1px solid var(--input-border);
   background: var(--input-bg);
@@ -782,4 +785,6 @@ input[type="range"]::-moz-range-thumb {
   .info-card { padding: 22px 20px; }
   .info-card .chance-row { grid-template-columns: 1fr; }
   .chart-wrap { height: 280px; }
+  .amount-input-row { gap: 6px; }
+  .amount-input { padding: 14px 12px; }
 }
