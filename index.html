@@ -78,8 +78,11 @@
     <div class="visually-hidden">
       <table id="dataTable"></table>
     </div>
+  </div>
 
-    <div style="margin-top: 28px;">
+  <!-- Paramètres -->
+  <div class="glass card params-card">
+    <div>
       <p class="inputs-title">Ajoutez / Modifiez votre capital de départ</p>
       <div class="input-row">
         <button class="input-tile" id="capitalTile" type="button">
@@ -107,7 +110,7 @@
         <button class="input-tile" id="ageTile" type="button">
           <div class="label-group">
             <div class="sub">Âge actuel</div>
-            <div><span class="val" id="ageValue">49</span><span class="unit"> ans</span></div>
+            <div><span class="val" id="ageValue">25</span><span class="unit"> ans</span></div>
           </div>
           <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
         </button>
@@ -140,7 +143,7 @@
 
       <div class="input-row" style="margin-top: 22px;">
         <button class="btn-primary" id="exportBtn" type="button">Exporter le graphique (PNG)</button>
-        <button class="btn-primary" id="resetBtn" type="button" style="background: transparent; color: var(--c-text); border: 1.5px solid var(--c-line);">Réinitialiser la simulation</button>
+        <button class="btn-primary btn-reset" id="resetBtn" type="button">Réinitialiser la simulation</button>
       </div>
     </div>
   </div>

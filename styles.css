@@ -72,7 +72,7 @@
 
   .summary .year-btn:hover { background: rgba(255, 255, 255, 0.1); }
 
-  .info-card .note { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.1); }
+  .info-card .note { background: rgba(244, 242, 237, 0.95); border-color: rgba(255, 255, 255, 0.9); color: #1a1a1a; box-shadow: 0 4px 16px -6px rgba(0, 0, 0, 0.35); }
 
   .proj-option { border-color: rgba(255, 255, 255, 0.12); background: rgba(255, 255, 255, 0.06); }
   .proj-option:hover { background: rgba(255, 255, 255, 0.12); }
@@ -221,8 +221,13 @@ body::after {
 }
 
 /* ---------- Main card ---------- */
+/* ---------- Main card ---------- */
 .card {
   padding: 32px 32px 28px;
+}
+
+.params-card {
+  padding: 26px 32px 28px;
 }
 
 .summary {
@@ -448,12 +453,14 @@ body::after {
 }
 
 .info-card .note {
-  font-size: 13px;
-  color: var(--c-text-soft);
-  padding: 14px 16px;
-  background: rgba(255, 255, 255, 0.45);
+  font-size: 14px;
+  line-height: 1.55;
+  color: #1a1a1a;
+  padding: 16px 18px;
+  background: rgba(255, 255, 255, 0.94);
   border-radius: 14px;
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 1);
+  box-shadow: 0 4px 16px -6px rgba(0, 0, 0, 0.18);
   margin-top: 8px;
 }
 
@@ -774,10 +781,22 @@ input[type="range"]::-moz-range-thumb {
 .btn-primary:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.3); }
 .btn-primary:disabled { opacity: 0.35; cursor: not-allowed; }
 
+.btn-reset {
+  background: transparent;
+  color: #C0524D;
+  border: 1.5px solid rgba(192, 82, 77, 0.55);
+}
+
+.btn-reset:hover:not(:disabled) {
+  background: rgba(192, 82, 77, 0.08);
+  border-color: rgba(192, 82, 77, 0.8);
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 640px) {
   body { padding: 12px 8px; }
   .card { padding: 22px 20px 20px; }
+  .params-card { padding: 20px 20px 18px; }
   .topbar { padding: 16px 20px; }
   .summary .amount { font-size: 34px; }
   .summary .year-btn { font-size: 22px; }

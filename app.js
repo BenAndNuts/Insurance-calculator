@@ -7,8 +7,8 @@ const DEFAULTS = {
   startingAmount: 1000,
   contributionAmount: 500,
   frequency: 'mensuelle', // mensuelle | trimestrielle | semestrielle | annuelle
-  years: 18,
-  age: 49,
+  years: 10,
+  age: 25,
   retirementAge: 64,      // âge légal de la retraite en France (réforme 2023)
   grossReturn: 0.075,     // Yomoni Profil 10 — Risky, 100% ETF
   fees: 0.016,
