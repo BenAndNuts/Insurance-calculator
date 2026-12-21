@@ -782,14 +782,14 @@ input[type="range"]::-moz-range-thumb {
 .btn-primary:disabled { opacity: 0.35; cursor: not-allowed; }
 
 .btn-reset {
-  background: transparent;
-  color: #C0524D;
-  border: 1.5px solid rgba(192, 82, 77, 0.55);
+  background: rgba(198, 68, 60, 0.14);
+  color: #E05A50;
+  border: 1.5px solid rgba(224, 90, 80, 0.7);
 }
 
 .btn-reset:hover:not(:disabled) {
-  background: rgba(192, 82, 77, 0.08);
-  border-color: rgba(192, 82, 77, 0.8);
+  background: rgba(198, 68, 60, 0.25);
+  border-color: rgba(224, 90, 80, 0.95);
 }
 
 /* ---------- Responsive ---------- */
