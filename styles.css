@@ -77,10 +77,10 @@
   .proj-option { border-color: rgba(255, 255, 255, 0.12); background: rgba(255, 255, 255, 0.06); }
   .proj-option:hover { background: rgba(255, 255, 255, 0.12); }
   .proj-option.selected { border-color: var(--c-text); background: rgba(255, 255, 255, 0.14); }
-  .proj-option .radio { border-color: #777; }
+  .proj-option .radio { border-color: #999; }
   .proj-option.selected .radio { border-color: var(--c-text); background: var(--c-text); }
 
-  input[type="range"] { background: linear-gradient(to right, var(--c-text) 0%, var(--c-text) var(--pct, 50%), #4a4a55 var(--pct, 50%), #4a4a55 100%); }
+  input[type="range"] { background: linear-gradient(to right, var(--c-text) 0%, var(--c-text) var(--pct, 50%), #6a6a78 var(--pct, 50%), #6a6a78 100%); }
   input[type="range"]::-webkit-slider-thumb { background: var(--c-text); }
 
   .toggle-row { border-color: rgba(255, 255, 255, 0.12); background: rgba(255, 255, 255, 0.06); }
@@ -540,6 +540,21 @@ body::after {
 .proj-option:hover { background: rgba(255, 255, 255, 0.8); }
 .proj-option.selected { border-color: var(--c-text); background: rgba(255, 255, 255, 0.85); }
 
+/* Option "Choisissez l'année" : toujours en thème clair pour la lisibilité du slider */
+.proj-option.custom-option {
+  background: #f4f2ed;
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+.proj-option.custom-option .t { color: #1a1a1a; }
+.proj-option.custom-option .s { color: #555; }
+.proj-option.custom-option .radio { border-color: #999; }
+.proj-option.custom-option.selected { border-color: #1a1a1a; background: #f4f2ed; }
+.proj-option.custom-option.selected .radio { border-color: #1a1a1a; background: #1a1a1a; }
+.proj-option.custom-option input[type="range"] { background: linear-gradient(to right, #1a1a1a 0%, #1a1a1a var(--pct, 50%), #d6d6d6 var(--pct, 50%), #d6d6d6 100%); }
+.proj-option.custom-option input[type="range"]::-webkit-slider-thumb { background: #1a1a1a; }
+.proj-option.custom-option input[type="range"]::-moz-range-thumb { background: #1a1a1a; }
+
 .proj-option .radio {
   width: 22px;
   height: 22px;
@@ -578,7 +593,7 @@ body::after {
 
 .proj-option .titles .s {
   font-size: 13px;
-  color: var(--c-text-mute);
+  color: var(--c-text-soft);
 }
 
 .proj-option .slider-wrap {

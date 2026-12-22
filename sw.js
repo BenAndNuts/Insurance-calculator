@@ -1,5 +1,5 @@
 // Service worker — cache-first pour l'usage hors-ligne
-const CACHE = 'simu-av-v5';
+const CACHE = 'simu-av-v6';
 const ASSETS = [
   './',
   './index.html',

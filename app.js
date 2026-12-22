@@ -695,7 +695,7 @@ function renderProjOptions() {
   // Custom slider
   const custom = document.createElement('div');
   const isCustom = projDraft.selected === 'custom';
-  custom.className = 'proj-option' + (isCustom ? ' selected' : '');
+  custom.className = 'proj-option custom-option' + (isCustom ? ' selected' : '');
   custom.innerHTML = `
     <div class="radio"></div>
     <div class="titles" style="width:100%;">
